@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Entities/Entities.csproj" />
+  <Project Path="Intratructure/Intratructure.csproj" />
+  <Project Path="TestProject/TestProject.csproj" />
+  <Project Path="TodoList/TodoList.csproj" />
+  <Project Path="UserCase/UserCase.csproj" />
+</Solution>
